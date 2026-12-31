@@ -1,0 +1,29 @@
+{
+ "actions": {
+  "ROLL":           {"seconds": 0.201, "touch": "tap",  "measured": true},
+  "LEVEL":          {"seconds": 0.122, "touch": "tap",  "measured": true},
+  "BUY":            {"seconds": 0.180, "touch": "tap",  "measured": true},
+  "SELL":           {"seconds": 0.365, "touch": "drag", "measured": true},
+  "PLACE":          {"seconds": 0.365, "touch": "drag", "measured": true},
+  "BENCH":          {"seconds": 0.365, "touch": "drag", "measured": true},
+  "EQUIP":          {"seconds": 0.365, "touch": "drag", "measured": true},
+  "PICK_AUGMENT":   {"seconds": 0.104, "touch": "tap",  "measured": true},
+  "REROLL_AUGMENT": {"seconds": 0.161, "touch": "tap",  "measured": true},
+  "OPEN_ANVIL":     {"seconds": 0.365, "touch": "drag", "measured": true},
+  "PICK_ARMORY":    {"seconds": 0.140, "touch": "tap",  "measured": true},
+  "LOCK":           {"seconds": 0.122, "touch": "tap",  "measured": false},
+  "MIX":            {"seconds": 0.201, "touch": "tap",  "measured": false},
+  "TRAIT_BUTTON":   {"seconds": 0.201, "touch": "tap",  "measured": false},
+  "CANCEL_CONVERSION": {"seconds": 0.201, "touch": "tap", "measured": false},
+  "COMBINE_ITEMS":  {"seconds": 0.365, "touch": "drag", "measured": false},
+  "SWAP_ITEMS":     {"seconds": 0.365, "touch": "drag", "measured": false},
+  "MOVE_BENCH":     {"seconds": 0.365, "touch": "drag", "measured": false}
+ },
+ "first_of_planning": {
+  "tap":  {"seconds": 0.925, "measured": true},
+  "drag": {"seconds": 1.360, "measured": true}
+ },
+ "moments": {
+  "FINAL_SCOUT": {"seconds_before_the_planning_ends": 6.0, "measured": false}
+ }
+}

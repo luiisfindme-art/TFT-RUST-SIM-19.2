@@ -1,0 +1,4 @@
+/target/
+# The game's data belongs to Riot Games: never commit it.
+/data/*
+!/data/action_times_set19.json

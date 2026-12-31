@@ -1,0 +1,18 @@
+[package]
+name = "tft-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "The fight engine: runs the scripts of the data image over a native Rust layer"
+
+[features]
+# the system allocator in place of pool_alloc
+system-alloc = []
+
+[dependencies]
+serde_json = { workspace = true }
+flate2 = { workspace = true }
+indexmap = "2"
+tft-rng = { path = "../tft-rng" }
+tft-match = { path = "../tft-match" }

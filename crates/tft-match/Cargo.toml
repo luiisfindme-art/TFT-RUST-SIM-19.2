@@ -1,0 +1,12 @@
+[package]
+name = "tft-match"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "The match frame: shop, pool, army, gold, experience, rounds, pairings, damage"
+
+[dependencies]
+serde_json = { workspace = true }
+tft-rng = { path = "../tft-rng" }
+indexmap = "2"
